@@ -1,0 +1,34 @@
+import os
+
+API_FOOTBALL_KEY = os.environ.get("API_FOOTBALL_KEY", "").strip()
+TOKEN = os.environ.get("BOT_TOKEN", "").strip()
+
+ADMIN_IDS = [
+    8413337840,
+    7395293179,
+    7637671496,
+]
+
+CASINO_BET    = 50
+CASINO_PRIZE  = 100
+
+START_BALANCE = 1500
+
+SALARY_COOLDOWN = 90 * 60
+
+BIZ_COOLDOWN = 3 * 60 * 60
+
+CASINO_WIN_CHANCE = 45
+
+# Реальный курс BTC загружается при старте бота через API
+BTC_PRICE = 55_000
+
+BANK_DEPOSIT_RATE_PER_HOUR = 0.005
+BANK_CREDIT_RATE_PER_HOUR  = 0.01
+
+# Максимальный кредит = баланс * CREDIT_LIMIT_MULT (минимум 50 000)
+CREDIT_LIMIT_MULT = 2
+
+REGISTRATION_CHAT_ID = -1003387594559
+REGISTRATION_TOPIC_ID = 14
+GAME_CHAT_ID = -1003387594559
